@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>PixelHub</title>
+</head>
+<body>
+    <main>
+        <header class="block-titulo" id="topo">
+            <h1>PixelHub</h1>
+
+            <div class="barra-busca">
+                <input type="text" id="pesquisa" placeholder="🔍 Procure por nome ou gênero" onkeyup="aplicarFiltros()">
+                <button type="button" class="btn-roleta" onclick="sortearJogo()">🎲 Me surpreenda</button>
+            </div>
+
+            <div class="controles">
+                <div class="filtros-status" id="filtrosStatus">
+                    <button type="button" class="chip ativo" data-status="todos" onclick="mudarFiltroStatus('todos', this)">Todos</button>
+                    <button type="button" class="chip" data-status="quero" onclick="mudarFiltroStatus('quero', this)">Quero jogar</button>
+                    <button type="button" class="chip" data-status="jogando" onclick="mudarFiltroStatus('jogando', this)">Jogando</button>
+                    <button type="button" class="chip" data-status="zerado" onclick="mudarFiltroStatus('zerado', this)">Zerado</button>
+                </div>
+
+                <select id="ordenacao" onchange="aplicarFiltros()">
+                    <option value="padrao">Ordenar: Padrão</option>
+                    <option value="geral">Maior nota geral</option>
+                    <option value="jogadores">Maior nota jogadores</option>
+                    <option value="az">A – Z</option>
+                </select>
+            </div>
+        </header>
+
+        <div class="block-grid" id="cardGames"></div>
+
+        <div class="block topo">
+            <a href="#topo">
+                <button type="button">Voltar ao topo!</button>
+            </a>
+        </div>
+    </main>
+    <div class="modal-overlay" id="modalTrailer" onclick="fecharModalFora(event)">
+        <div class="modal-conteudo">
+            <button type="button" class="modal-fechar" onclick="fecharModalTrailer()">✕</button>
+            <h2 id="modalTitulo"></h2>
+            <div id="modalMidia"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
