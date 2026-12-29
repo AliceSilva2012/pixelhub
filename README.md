@@ -18,7 +18,7 @@
 
 ## 💻 Sobre o Projeto
 
-O **PixelHub** (`pixelhub`) nasceu como um catálogo estático de jogos e foi refatorado para uma arquitetura **full-stack** com **Node.js** e **Express.js**. O objetivo foi eliminar links de imagem quebrados, proteger a chave da API no back-end com variáveis de ambiente (`.env`) e modernizar a interface para um visual inspirado em **cartuchos**, com capas no topo e cores temáticas para cada jogo.
+O **PixelHub** (`pixelhub`) nasceu como um catálogo estático de jogos e foi refatorado para uma arquitetura **full-stack** com **Node.js** e **Express.js**. O objetivo foi eliminar links de imagem quebrados e modernizar a interface para um visual inspirado em **cartuchos**, com capas no topo e cores temáticas para cada jogo.
 
 A aplicação consome a **RAWG API** através de um servidor proxy em Express com cache em memória (`Map`), além de oferecer busca em tempo real, filtros por status de progresso, ordenação por nota ou ordem alfabética, roleta aleatória (**Me surpreenda**) e modais de trailer integrados ao YouTube.
 
