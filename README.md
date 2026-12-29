@@ -31,7 +31,7 @@ A aplicação consome a **RAWG API** através de um servidor proxy em Express co
 - **Efeito Skeleton Shimmer:** Enquanto cada capa é buscada na API, o card exibe uma animação suave de carregamento em CSS, invés de exibir o card simplesmente vazio.
 - **Visual em Estilo Cartucho:** Cards com a imagem colada no topo, título logo abaixo e borda/destaque na cor temática de cada jogo (`--cor-jogo`).
 - **Mapeamento Inteligente (`buscaApi`):** Permite definir termos de busca específicos para jogos com nomes em português, acentos ou títulos parecidos com filmes/outras versões (ex.: *Mario Kart 8 Deluxe*, *Marvel's Spider-Man 2*).
-- **Modal de Trailer do YouTube:** Botão **🎬 Ver trailer** que abre um player responsivo em `16:9` via `iframe` do YouTube. Para jogos sem vídeo configurado, exibe uma mensagem elegante de **"Trailer indisponível"**.
+- **Modal de Trailer do YouTube:** Botão **🎬 Ver trailer** que abre um player responsivo em `16:9` via `iframe` do YouTube. Para jogos sem vídeo configurado, exibe uma mensagem de **"Trailer indisponível"**.
 - **Controle de Status (Persistência Local):** Permite alternar cada jogo entre `Quero jogar`, `Jogando` e `Zerado`, salvando automaticamente no `localStorage` do navegador (`pixelhub_status`).
 - **Busca, Filtros, Ordenação e Roleta:** Pesquisa instantânea por nome ou gênero, chips de filtro por status, ordenação por nota geral, nota dos jogadores ou A–Z, e botão **Me surpreenda** para sortear um jogo aleatório na tela.
 
