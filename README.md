@@ -28,7 +28,7 @@ A aplicação consome a **RAWG API** através de um servidor proxy em Express co
 
 - **Busca Automática de Capas (RAWG API Proxy):** O back-end em Express consulta a **RAWG API** usando a chave protegida no `.env` (`RAWG_API_KEY`) e devolve apenas a URL da capa para o front-end.
 - **Cache em Memória (`Map`) & Carregamento em Lotes:** As capas buscadas ficam salvas em cache no servidor (`cacheCapas`) e são carregadas em lotes paralelos de 4 em 4 no navegador, evitando lentidão e respeitando o limite de requisições da API.
-- **Efeito Skeleton Shimmer:** Enquanto cada capa é buscada na API, o card exibe uma animação suave de carregamento em CSS.
+- **Efeito Skeleton Shimmer:** Enquanto cada capa é buscada na API, o card exibe uma animação suave de carregamento em CSS, invés de exibir o card simplesmente vazio.
 - **Visual em Estilo Cartucho:** Cards com a imagem colada no topo, título logo abaixo e borda/destaque na cor temática de cada jogo (`--cor-jogo`).
 - **Mapeamento Inteligente (`buscaApi`):** Permite definir termos de busca específicos para jogos com nomes em português, acentos ou títulos parecidos com filmes/outras versões (ex.: *Mario Kart 8 Deluxe*, *Marvel's Spider-Man 2*).
 - **Modal de Trailer do YouTube:** Botão **🎬 Ver trailer** que abre um player responsivo em `16:9` via `iframe` do YouTube. Para jogos sem vídeo configurado, exibe uma mensagem elegante de **"Trailer indisponível"**.
