@@ -24,6 +24,15 @@ A aplicação consome a **RAWG API** através de um servidor proxy em Express co
 
 ---
 
+## 🌎 Teste meu projeto no seu navegador!
+
+- **🔗 PixelHub:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://pixelhub-rosy.vercel.app)
+
+> [!TIP]
+> Em algumas seções abaixo tem os passos para executar o projeto localmente na sua máquina. 
+
+---
+
 ## ⚙️ Funcionalidades
 
 - **Busca Automática de Capas (RAWG API Proxy):** O back-end em Express consulta a **RAWG API** usando a chave protegida no `.env` (`RAWG_API_KEY`) e devolve apenas a URL da capa para o front-end.
@@ -103,12 +112,6 @@ Para quem está em dúvida do que jogar, o botão **Me surpreenda** sorteia um j
 
 <img width="1436" height="260" alt="image" src="https://github.com/user-attachments/assets/ec4b86af-01b1-4799-a39f-c382304518ea" />
 <img width="1438" height="863" alt="image" src="https://github.com/user-attachments/assets/5597a6ec-244d-4d2b-8adf-761b6cec5bca" />
-
----
-
-## 🌎 Teste meu projeto no seu navegador!
-
-- **🔗 PixelHub:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://pixelhub-rosy.vercel.app)
 
 ---
 
